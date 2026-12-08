@@ -10,4 +10,4 @@ This profile contains some of my work (any that is publicly viewable, that is). 
 
 ## Current Work
 
-I'm just starting out at college, so nothing yet! I'm hoping to get involved in some computational astrophysics research on campus or possibly work on my campus museum's initiative to digitize their collection.
+I'm currently working under Prof. Sean Foster on the international PIONEER experiment collaboration! Specifically, I work on designing and testing techniques to better determine the endpoints of particles that we track in the simulation, which will eventually be used in the experiment in Switzerland!
