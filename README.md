@@ -1,6 +1,6 @@
 # NK-NYC
 
-Hi! I'm Nat, a NYC-based college student going to school at Amherst College in Massachusetts. I'm a physics & computer science major interested in all things astrophysics, computational physics, and computer science! 
+Hi! I'm Natalie, a NYC-based college student going to school at Amherst College in Massachusetts. I'm a physics & math major interested in all things astrophysics, computational physics, and computer science! 
 
 ## Past Experience
 
